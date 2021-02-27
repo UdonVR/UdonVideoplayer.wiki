@@ -11,7 +11,7 @@ Enjoy our stuff? Please consider supporting us so we can provide more free conte
     <img src="https://www.ko-fi.com/img/githubbutton_sm.svg" height="30"></a>
 </p>
 <p align="center">
-and you get some benefits.
+PLUS you get some benefits.
 </p>
 
 ---------------------
