@@ -1,4 +1,4 @@
-# Getting Started
+## Quest Limitations
 Quest videoplayer's are limited by VRC, they do work but you cant do a whole lot with them.
 In order to play a video on Quest it needs to be a `direct link to an MP4` or other supported video.
 
