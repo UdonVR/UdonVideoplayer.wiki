@@ -2,6 +2,10 @@ We have a movie menu available to Patreons ($5 tier+) that lets you add and orga
 
 **legal disclaimer: UdonVR is not condoning the use of piracy. The use of this menu is intended for media that you have a license to use. No support will be provided if you are adding un licensed content to this menu. We are not responsible for the content that you add.**
 
+## Placing in your scene
+The prefab for the menu is at ``
+Drag this into the root of your scene **then unpack it**. The menu needs to be unpacked for it to work. To unpack it, right click the menu and hit `Unpack Prefab`. you do not need to unpack it completely, and it is not recommended that you do.
+
 ## Data Assets
 URL's are stored int asset files. These files are stored in `Assets/_UdonVR/Menu/Data`. Template is also stored there for you to duplicate and use for making your own sub menus. There's 2 different templates for you to choose from, `MovieDataTemplate` and `SeriesDataTemplate`.
 
